@@ -1,0 +1,18 @@
+# Node / tooling
+node_modules/
+npm-debug.log*
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+
+# Temporary
+*.tmp
+*.swp

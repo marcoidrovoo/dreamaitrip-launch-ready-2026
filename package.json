@@ -1,0 +1,13 @@
+{
+  "name": "dreamaitrip",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "check": "node scripts/validate.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "DreamAiTrip frontend MVP"
+}

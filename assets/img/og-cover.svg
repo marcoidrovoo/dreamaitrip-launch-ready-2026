@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="DreamAiTrip">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff5e8" />
+      <stop offset="60%" stop-color="#cfe7f5" />
+      <stop offset="100%" stop-color="#f1d8b9" />
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a756b" />
+      <stop offset="100%" stop-color="#caa26b" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect x="88" y="80" width="1024" height="470" rx="34" fill="#ffffff" opacity="0.82" />
+  <rect x="140" y="150" width="112" height="112" rx="24" fill="url(#mark)" />
+  <path d="M172 229v-48h23c20 0 32 9 32 24 0 15-12 24-32 24h-23zm16-13h8c11 0 16-4 16-11 0-8-5-11-16-11h-8v22z" fill="#fff" />
+  <text x="286" y="202" font-family="Georgia,serif" font-size="68" fill="#1f1b17">DreamAiTrip</text>
+  <text x="286" y="260" font-family="Arial,sans-serif" font-size="34" fill="#3b342d">Accessible City Itineraries for Every Budget</text>
+  <text x="140" y="350" font-family="Arial,sans-serif" font-size="28" fill="#2a756b">Hotels, activities, restaurants, and local transit. No flights.</text>
+  <text x="140" y="405" font-family="Arial,sans-serif" font-size="24" fill="#3b342d">Discover curated plans today and personalized generation soon.</text>
+</svg>

@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Browse accessible city itineraries for every budget. Hotels, activities, restaurants, and local transit—no flights." />
+    <title>Itineraries | DreamAiTrip</title>
+    <meta name="theme-color" content="#2a756b" />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://dreamaitrip.com/itineraries.html" />
+    <meta property="og:site_name" content="DreamAiTrip" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Itineraries | DreamAiTrip" />
+    <meta property="og:description" content="Browse accessible city itineraries for every budget. Hotels, activities, restaurants, and local transit—no flights." />
+    <meta property="og:url" content="https://dreamaitrip.com/itineraries.html" />
+    <meta property="og:image" content="https://dreamaitrip.com/assets/img/og-cover.svg" />
+    <meta property="og:image:alt" content="DreamAiTrip travel itinerary planning" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Itineraries | DreamAiTrip" />
+    <meta name="twitter:description" content="Browse accessible city itineraries for every budget. Hotels, activities, restaurants, and local transit—no flights." />
+    <meta name="twitter:image" content="https://dreamaitrip.com/assets/img/og-cover.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="page-itineraries">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">D</span>
+          DreamAiTrip
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav">Menu</button>
+        <nav class="nav-links" id="primary-nav" data-nav>
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link active" href="itineraries.html">Itineraries</a>
+          <a class="nav-link" href="destinations.html">Destinations</a>
+          <a class="nav-link" href="services.html">How it works</a>
+          <a class="nav-link" href="pricing.html">Pricing</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <a class="nav-link" href="blog.html">Blog</a>
+          <a class="nav-link" href="careers.html">Careers</a>
+        </nav>
+        <a class="btn small" href="contact.html">Get help</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container split">
+          <div>
+            <span class="eyebrow">Itinerary Finder</span>
+            <h1>Find a city itinerary that matches your budget and style.</h1>
+            <p class="lead">
+              Browse sample itineraries designed for all incomes. Every plan focuses on <strong>hotels</strong>, <strong>activities</strong>, <strong>restaurants</strong>, and
+              <strong>local transit</strong> — <strong>no flights</strong>.
+            </p>
+          </div>
+          <div class="hero-card reveal">
+            <h3>Coming soon</h3>
+            <p>We will generate real itineraries via an API. For now, explore our curated templates and filter to your perfect fit.</p>
+            <a class="btn primary" href="#filters">Browse itineraries</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted" id="filters">
+        <div class="container">
+          <div class="section-title">
+            <span class="eyebrow">Filters</span>
+            <h2>Dial in the perfect itinerary.</h2>
+            <p class="lead">Use as many filters as you want. Results update instantly.</p>
+            <p class="hint" id="itinerary-disclaimer"></p>
+          </div>
+
+          <form class="filters reveal" id="itinerary-filters" autocomplete="off">
+            <div class="filters-grid">
+              <div class="field filter-span-6">
+                <label for="q">Search</label>
+                <input id="q" name="q" type="search" placeholder="Search city, country, or vibe (e.g., food, museums)" />
+              </div>
+              <div class="field filter-span-3">
+                <label for="city">City</label>
+                <select id="city" name="city">
+                  <option value="">All cities</option>
+                </select>
+              </div>
+              <div class="field filter-span-3">
+                <label for="days">Trip length</label>
+                <select id="days" name="days">
+                  <option value="">Any length</option>
+                  <option value="3-4">Weekend (3–4 days)</option>
+                  <option value="5-7">5–7 days</option>
+                  <option value="8+">8+ days</option>
+                </select>
+              </div>
+
+              <fieldset class="filter-span-12">
+                <legend>Budget tier</legend>
+                <div class="chip-group" id="budget-tiers">
+                  <label class="chip">
+                    <input type="checkbox" name="tier" value="budget" checked />
+                    <span>Budget</span>
+                  </label>
+                  <label class="chip">
+                    <input type="checkbox" name="tier" value="mid" checked />
+                    <span>Mid</span>
+                  </label>
+                  <label class="chip">
+                    <input type="checkbox" name="tier" value="splurge" checked />
+                    <span>Splurge</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="field filter-span-4">
+                <label for="maxDaily">Max daily budget (USD)</label>
+                <input id="maxDaily" name="maxDaily" type="number" inputmode="numeric" min="0" step="10" placeholder="No limit" />
+              </div>
+              <div class="field filter-span-4">
+                <label for="pace">Pace</label>
+                <select id="pace" name="pace">
+                  <option value="">Any pace</option>
+                  <option value="relaxed">Relaxed</option>
+                  <option value="balanced">Balanced</option>
+                  <option value="packed">Packed</option>
+                </select>
+              </div>
+              <div class="field filter-span-4">
+                <label for="traveler">Traveler type</label>
+                <select id="traveler" name="traveler">
+                  <option value="">Any</option>
+                  <option value="solo">Solo</option>
+                  <option value="couple">Couple</option>
+                  <option value="friends">Friends</option>
+                  <option value="family">Family</option>
+                </select>
+              </div>
+
+              <fieldset class="filter-span-12">
+                <legend>Interests</legend>
+                <div class="chip-group" id="interests">
+                  <span class="hint">Loading interests…</span>
+                </div>
+              </fieldset>
+
+              <div class="field filter-span-4">
+                <label for="transit">Transit</label>
+                <select id="transit" name="transit">
+                  <option value="">Any</option>
+                  <option value="walk">Walk-first</option>
+                  <option value="public_transit">Public transit</option>
+                  <option value="rideshare">Rideshare-friendly</option>
+                </select>
+              </div>
+              <fieldset class="filter-span-8">
+                <legend>Accessibility</legend>
+                <div class="chip-group">
+                  <label class="chip">
+                    <input type="checkbox" name="wheelchair" value="1" />
+                    <span>Wheelchair-friendly options</span>
+                  </label>
+                  <label class="chip">
+                    <input type="checkbox" name="lowWalking" value="1" />
+                    <span>Low-walking options</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="field filter-span-4">
+                <label for="sort">Sort by</label>
+                <select id="sort" name="sort">
+                  <option value="match">Best match</option>
+                  <option value="price-asc">Lowest daily max</option>
+                  <option value="days-asc">Shortest</option>
+                  <option value="days-desc">Longest</option>
+                </select>
+              </div>
+
+              <div class="filter-actions filter-span-8">
+                <div class="results-meta" id="results-meta" role="status" aria-live="polite" aria-atomic="true">
+                  Loading itineraries…
+                </div>
+                <button class="btn ghost" type="reset">Reset filters</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-title">
+            <span class="eyebrow">Results</span>
+            <h2>Itineraries</h2>
+          </div>
+          <div class="grid grid-3" id="itinerary-results" aria-live="polite" aria-busy="true"></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <div class="card">
+              <h3>No matches</h3>
+              <p>Try removing a filter or increase your budget limit.</p>
+              <button class="btn primary" type="button" id="reset-empty">Reset filters</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted">
+        <div class="container">
+          <div class="cta-panel reveal">
+            <div>
+              <span class="eyebrow">Need something specific?</span>
+              <h2>Tell us your budget, city, and vibe — and we will help you plan.</h2>
+            </div>
+            <div class="hero-actions">
+              <a class="btn primary" href="contact.html">Get planning help</a>
+              <a class="btn ghost" href="services.html">See how it works</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark">D</span>
+            DreamAiTrip
+          </a>
+          <p>Accessible city itineraries for every budget. Hotels, activities, restaurants, and local transit — no flights.</p>
+          <small>Built for travelers everywhere.</small>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <div class="list">
+            <a href="itineraries.html">Itineraries</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="pricing.html">Pricing</a>
+          </div>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <div class="list">
+            <a href="about.html">About</a>
+            <a href="careers.html">Careers</a>
+            <a href="blog.html">Blog</a>
+          </div>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <div class="list">
+            <a href="contact.html">Contact</a>
+            <a href="services.html">How it works</a>
+            <a href="contact.html">Partnerships</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/site.js" defer></script>
+    <script src="assets/js/itinerary-source.js" defer></script>
+    <script src="assets/js/itineraries.js" defer></script>
+  </body>
+</html>
